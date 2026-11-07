@@ -1,26 +1,26 @@
 module github.com/ingitdb/dalgo2ingitdb4github
 
-go 1.26.0
+go 1.27.0
 
 toolchain go1.27.3
 
 require (
-	github.com/dal-go/dalgo v0.101.4
+	github.com/dal-go/dalgo v0.102.0
 	github.com/dal-go/record v0.1.5
 	github.com/google/go-github/v88 v88.0.0
-	github.com/ingitdb/ingitdb-go/ingitdb v0.10.2
+	github.com/ingitdb/ingitdb-go/ingitdb v0.10.6
 	github.com/pelletier/go-toml/v2 v2.4.3
 	gopkg.in/yaml.v3 v3.0.1
 )
 
 require (
 	github.com/RoaringBitmap/roaring/v2 v2.30.0 // indirect
-	github.com/bits-and-blooms/bitset v1.24.6 // indirect
+	github.com/bits-and-blooms/bitset v1.29.0 // indirect
 	github.com/google/go-querystring v1.2.0 // indirect
 	github.com/ingr-io/ingr-go v0.0.2 // indirect
 	github.com/kr/text v0.2.0 // indirect
 	github.com/mschoch/smat v0.2.0 // indirect
 	github.com/strongo/random v0.0.3 // indirect
-	go.starlark.net v0.0.0-20260708150628-5395d018f003 // indirect
-	golang.org/x/sys v0.47.0 // indirect
+	go.starlark.net v0.0.0-20261021141710-4f4267fb140d // indirect
+	golang.org/x/sys v0.49.0 // indirect
 )

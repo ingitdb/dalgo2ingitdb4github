@@ -2,7 +2,8 @@ package dalgo2ghingitdb
 
 import (
 	"context"
-	"encoding/json"
+	"encoding/json/jsontext"
+	json "encoding/json/v2"
 	"fmt"
 
 	"github.com/dal-go/dalgo/dal"
@@ -277,7 +278,7 @@ func encodeRecordContent(data map[string]any, format ingitdb.RecordFormat) ([]by
 		}
 		return encoded, nil
 	case ingitdb.RecordFormatJSON:
-		encoded, err := json.MarshalIndent(data, "", "  ")
+		encoded, err := json.Marshal(data, jsontext.WithIndent("  "), json.Deterministic(true))
 		if err != nil {
 			return nil, fmt.Errorf("failed to encode JSON record: %w", err)
 		}
