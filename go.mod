@@ -8,7 +8,7 @@ require (
 	github.com/dal-go/dalgo v0.104.3-0.20261201100404-9774060631db
 	github.com/dal-go/record v0.1.6-0.20261201094123-a7001b3b931a
 	github.com/google/go-github/v88 v88.0.0
-	github.com/ingitdb/ingitdb-go/ingitdb v0.11.3
+	github.com/ingitdb/ingitdb-go/ingitdb v0.11.4
 	github.com/pelletier/go-toml/v2 v2.4.3
 	gopkg.in/yaml.v3 v3.0.1
 )
