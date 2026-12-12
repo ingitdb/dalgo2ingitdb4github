@@ -5,7 +5,7 @@ go 1.27.0
 toolchain go1.27.4
 
 require (
-	github.com/dal-go/dalgo v0.104.3-0.20261201100404-9774060631db
+	github.com/dal-go/dalgo v0.105.3
 	github.com/dal-go/record v0.1.6-0.20261201094123-a7001b3b931a
 	github.com/google/go-github/v88 v88.0.0
 	github.com/ingitdb/ingitdb-go/ingitdb v0.11.3
@@ -14,7 +14,7 @@ require (
 )
 
 require (
-	github.com/RoaringBitmap/roaring/v2 v2.30.0 // indirect
+	github.com/RoaringBitmap/roaring/v2 v2.33.3 // indirect
 	github.com/bits-and-blooms/bitset v1.29.0 // indirect
 	github.com/google/go-querystring v1.2.0 // indirect
 	github.com/ingr-io/ingr-go v0.0.2 // indirect
